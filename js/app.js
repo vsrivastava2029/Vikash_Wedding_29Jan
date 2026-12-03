@@ -121,7 +121,7 @@
       name: { en: "Haldi", hi: "हल्दी समारोह", hinglish: "Haldi" },
       day: { en: "Wednesday, 27 Jan 2027", hi: "बुधवार, 27 जनवरी 2027", hinglish: "Wednesday, 27 Jan 2027" },
       time: { en: "Morning Celebrations", hi: "प्रातःकालीन उत्सव", hinglish: "Morning Celebrations" },
-      place: "Vistara CourtYard, Varanasi",
+      place: "C-7/93 Piplani Katra Jaitpura, Varanasi",
       dress: { en: "Wear Yellow", hi: "पीले परिधान", hinglish: "Wear Yellow" },
       swatch: "#FACC15",
       colorName: { en: "Yellow", hi: "पीला", hinglish: "Yellow" }
@@ -132,7 +132,7 @@
       name: { en: "Sangeet", hi: "संगीत संध्या", hinglish: "Sangeet" },
       day: { en: "Wednesday, 27 Jan 2027", hi: "बुधवार, 27 जनवरी 2027", hinglish: "Wednesday, 27 Jan 2027" },
       time: { en: "Evening Celebrations", hi: "संध्या उत्सव", hinglish: "Evening Celebrations" },
-      place: "Vistara CourtYard, Varanasi",
+      place: "C-7/93 Piplani Katra Jaitpura, Varanasi",
       dress: { en: "Indo-Western", hi: "इंडो-वेस्टर्न", hinglish: "Indo-Western" },
       swatch: "linear-gradient(135deg, #2b3a67, #d4af37)",
       colorName: { en: "Jewel & Gold", hi: "उत्सव रंग", hinglish: "Jewel & Gold" }
@@ -143,7 +143,7 @@
       name: { en: "Matari Pujan", hi: "मटरी पूजन", hinglish: "Matari Pujan" },
       day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
       time: { en: "Traditional Rituals", hi: "पारंपरिक पूजा", hinglish: "Traditional Rituals" },
-      place: "Vistara CourtYard, Varanasi",
+      place: "C-7/93 Piplani Katra Jaitpura, Varanasi",
       dress: { en: "Traditional", hi: "पारंपरिक", hinglish: "Traditional" },
       swatch: "#E2CFAF",
       colorName: { en: "Beige", hi: "बेज", hinglish: "Beige" }
