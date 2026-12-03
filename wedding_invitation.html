@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="book-locked">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#6e1f2f" />
   <title>Vikash &amp; Swatika — Wedding Invitation | 29 Jan 2027</title>
+  <script>
+    if ("scrollRestoration" in history) { history.scrollRestoration = "manual"; }
+    window.scrollTo(0, 0);
+  </script>
 
   <!-- Google Fonts: Playfair Display & Montserrat (graceful fallback if offline) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,6 +46,12 @@
       font-family: var(--font-sans);
       overflow-x: hidden;
       scroll-behavior: smooth;
+    }
+
+    html.book-locked,
+    body.book-locked {
+      overflow: hidden;
+      height: 100svh;
     }
 
     /* Mobile Canvas Shell */
@@ -310,6 +320,7 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
+      touch-action: none;
       transition: transform 1.05s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.95s ease;
     }
 
@@ -1489,7 +1500,7 @@
     @keyframes hashtagShimmer { 0%, 60% { transform: translateX(-160%); } 100% { transform: translateX(260%); } }
   </style>
 </head>
-<body>
+<body class="book-locked">
   <div class="app-shell" id="appShell">
     <div class="paper-grain" aria-hidden="true"></div>
     <canvas id="petalsCanvas" aria-hidden="true"></canvas>
@@ -2803,16 +2814,41 @@
       });
       document.getElementById("musicBtn").addEventListener("click", () => Music.toggle());
 
+      function forceScrollTop() {
+        const prevDoc = document.documentElement.style.scrollBehavior;
+        const prevBody = document.body.style.scrollBehavior;
+        document.documentElement.style.scrollBehavior = "auto";
+        document.body.style.scrollBehavior = "auto";
+        window.scrollTo(0, 0);
+        document.documentElement.scrollTop = 0;
+        document.body.scrollTop = 0;
+        requestAnimationFrame(() => {
+          document.documentElement.style.scrollBehavior = prevDoc;
+          document.body.style.scrollBehavior = prevBody;
+        });
+      }
+
+      window.addEventListener("load", () => setTimeout(forceScrollTop, 0));
+      window.addEventListener("pageshow", () => {
+        if (!document.getElementById("bookScene").classList.contains("opening")) {
+          forceScrollTop();
+        }
+      });
+
       /* Opening 3D Book Interaction */
       function openBook() {
         const scene = document.getElementById("bookScene");
         const stage = document.getElementById("openingStage");
         if (scene.classList.contains("opening")) return;
+        document.documentElement.classList.remove("book-locked");
+        document.body.classList.remove("book-locked");
+        forceScrollTop();
         scene.classList.add("opening");
         document.getElementById("tapPrompt").style.opacity = "0";
         Music.fadeIn();
 
         setTimeout(() => {
+          forceScrollTop();
           stage.classList.add("zooming");
           document.getElementById("garlandLayer").classList.add("visible");
           document.getElementById("roseLayer").classList.add("visible");
@@ -2844,6 +2880,7 @@
          11. PRELOAD ALL ASSETS BEHIND THE LOADER
       ===================================================================== */
       async function boot() {
+        forceScrollTop();
         populateDecor();
         applyLanguage("en");
 
