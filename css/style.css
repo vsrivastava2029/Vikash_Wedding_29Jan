@@ -1209,6 +1209,13 @@ main {
   margin-left: 6px;
 }
 
+.fn-ornament-bar {
+  font-size: 12px;
+  letter-spacing: 0.35em;
+  color: rgba(232, 207, 136, 0.78);
+  padding: 6px 0;
+}
+
 .carousel-nav-row {
   display: flex;
   align-items: center;
@@ -1308,6 +1315,12 @@ main {
 /* =========================================================================
    7. LOCATION — ILLUSTRATED MAP CARD WITH ANIMATED ROUTE & PIN
 ========================================================================= */
+.location-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
 .map-card {
   background: #fffdf8;
   border: 1.5px solid var(--gold);
@@ -1338,7 +1351,8 @@ main {
 }
 
 .pin-pulse {
-  transform-origin: 242px 74px;
+  transform-box: fill-box;
+  transform-origin: center;
   animation: pinPulse 1.8s ease-out infinite;
 }
 
@@ -1358,6 +1372,20 @@ main {
 .map-body {
   padding: 18px;
   text-align: center;
+}
+
+.venue-role-pill {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(110, 31, 47, 0.09);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  color: var(--gold-dark);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .map-actions {

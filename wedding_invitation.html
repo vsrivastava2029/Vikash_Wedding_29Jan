@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=202612031750" />
+  <link rel="stylesheet" href="css/style.css?v=202612091112" />
 </head>
 <body class="book-locked">
   <div class="app-shell" id="appShell">
@@ -252,61 +252,127 @@
           <h2 class="sec-heading" data-i18n="locHeading">Location</h2>
         </div>
 
-        <div class="map-card reveal-text">
-          <a
-            class="map-illustration"
-            href="https://www.google.com/maps/search/?api=1&query=Vistara+CourtYard+Harahua+Varanasi"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open Vistara CourtYard on Google Maps"
-          >
-            <svg class="map-svg" viewBox="0 0 360 190" xmlns="http://www.w3.org/2000/svg">
-              <!-- Soft illustrated roads -->
-              <rect width="360" height="190" fill="#f7eae5" />
-              <path d="M0 155 Q120 135 200 105 T360 55" stroke="#e4c9bd" stroke-width="16" fill="none" stroke-linecap="round" />
-              <path d="M35 25 Q95 95 140 190" stroke="#ebd5cb" stroke-width="11" fill="none" stroke-linecap="round" />
-              <path d="M235 0 Q255 95 290 190" stroke="#ebd5cb" stroke-width="10" fill="none" stroke-linecap="round" />
+        <div class="location-stack">
+          <!-- Card 1: Home / Wedding Festive Venue -->
+          <div class="map-card reveal-text">
+            <a
+              class="map-illustration"
+              href="https://maps.app.goo.gl/mbcDQtUBoiUft6R89?g_st=iw"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Home Wedding Festive Venue on Google Maps"
+            >
+              <svg class="map-svg" viewBox="0 0 360 190" xmlns="http://www.w3.org/2000/svg">
+                <!-- Soft illustrated roads -->
+                <rect width="360" height="190" fill="#f7eae5" />
+                <path d="M0 148 Q115 130 205 102 T360 62" stroke="#e4c9bd" stroke-width="16" fill="none" stroke-linecap="round" />
+                <path d="M55 15 Q105 95 148 190" stroke="#ebd5cb" stroke-width="11" fill="none" stroke-linecap="round" />
+                <path d="M225 0 Q252 95 282 190" stroke="#ebd5cb" stroke-width="10" fill="none" stroke-linecap="round" />
 
-              <!-- Animated Golden Route -->
-              <path class="route-dash pauseable" d="M58 148 Q155 130 242 74" stroke="#6e1f2f" stroke-width="3.5" fill="none" stroke-linecap="round" />
+                <!-- Animated Golden Route -->
+                <path class="route-dash pauseable" d="M62 142 Q158 124 242 74" stroke="#6e1f2f" stroke-width="3.5" fill="none" stroke-linecap="round" />
 
-              <!-- Airport landmark -->
-              <circle cx="58" cy="148" r="6" fill="#d4af37" stroke="#6e1f2f" stroke-width="2" />
-              <text x="26" y="172" font-family="Montserrat, sans-serif" font-size="10" font-weight="600" fill="#6e1f2f">Babatpur Airport Rd</text>
+                <!-- Varanasi Landmark -->
+                <circle cx="62" cy="142" r="6" fill="#d4af37" stroke="#6e1f2f" stroke-width="2" />
+                <text x="26" y="168" font-family="Montserrat, sans-serif" font-size="10" font-weight="600" fill="#6e1f2f">Varanasi City</text>
 
-              <!-- Harahua label -->
-              <text x="155" y="138" font-family="Montserrat, sans-serif" font-size="10" font-weight="600" fill="#8b5a63">Harahua</text>
+                <!-- Jaitpura / Senpura label -->
+                <text x="148" y="136" font-family="Montserrat, sans-serif" font-size="10" font-weight="600" fill="#8b5a63">Senpura</text>
 
-              <!-- Pulsing Venue Pin -->
-              <circle class="pin-pulse pauseable" cx="242" cy="74" r="14" fill="rgba(212, 175, 55, 0.35)" />
-              <path d="M242 42 C229 42 220 51 220 63 C220 77 242 94 242 94 C242 94 264 77 264 63 C264 51 255 42 242 42 Z" fill="#6e1f2f" stroke="#e8cf88" stroke-width="2" />
-              <circle cx="242" cy="62" r="6.5" fill="#e8cf88" />
-              <text x="190" y="32" font-family="Playfair Display, Georgia, serif" font-size="12" font-weight="700" fill="#6e1f2f">Vistara CourtYard</text>
-            </svg>
-            <span class="map-tap-badge" data-i18n="tapMap">Tap map to open ↗</span>
-          </a>
+                <!-- Pulsing Home Pin -->
+                <circle class="pin-pulse pauseable" cx="242" cy="74" r="14" fill="rgba(212, 175, 55, 0.35)" />
+                <path d="M242 42 C229 42 220 51 220 63 C220 77 242 94 242 94 C242 94 264 77 264 63 C264 51 255 42 242 42 Z" fill="#6e1f2f" stroke="#e8cf88" stroke-width="2" />
+                <circle cx="242" cy="62" r="6.5" fill="#e8cf88" />
+                <text x="182" y="32" font-family="Playfair Display, Georgia, serif" font-size="12" font-weight="700" fill="#6e1f2f">Piplani Katra (Home)</text>
+              </svg>
+              <span class="map-tap-badge" data-i18n="tapMap">Tap map to open ↗</span>
+            </a>
 
-          <div class="map-body">
-            <h3 style="font-family: var(--font-display); font-size: 22px; color: var(--wine); margin: 0 0 6px;">
-              Vistara CourtYard
-            </h3>
-            <p style="font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0;">
-              Harahua Babatpur Airport Road, Varanasi
-            </p>
-            <div class="map-actions">
-              <a
-                class="btn-wine"
-                style="padding: 11px 12px; font-size: 12.5px;"
-                href="https://www.google.com/maps/search/?api=1&query=Vistara+CourtYard+Harahua+Varanasi"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="getDir"
-              >
-                Get directions
-              </a>
-              <button class="btn-outline-wine" id="copyAddrBtn" type="button" data-i18n="copyAddr">
-                Copy address
-              </button>
+            <div class="map-body">
+              <div class="venue-role-pill" data-i18n="locFestiveVenue">Wedding Festive Venue • Home</div>
+              <h3 style="font-family: var(--font-display); font-size: 22px; color: var(--wine); margin: 0 0 6px;" data-i18n="homeTitle">
+                Home — Senpura, Piplani Katra
+              </h3>
+              <p style="font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0;">
+                C-7/93 Senpura Piplani Katra, Varanasi<br />
+                <span style="font-size: 11.5px; color: var(--gold-dark); font-weight: 600;" data-i18n="homeEventsNote">Haldi, Sangeet &amp; Matari Pujan</span>
+              </p>
+              <div class="map-actions">
+                <a
+                  class="btn-wine"
+                  style="padding: 11px 12px; font-size: 12.5px;"
+                  href="https://maps.app.goo.gl/mbcDQtUBoiUft6R89?g_st=iw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="getDir"
+                >
+                  Get directions
+                </a>
+                <button class="btn-outline-wine" type="button" data-copy-addr="C-7/93 Senpura Piplani Katra, Varanasi" data-i18n="copyAddr">
+                  Copy address
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Main Wedding Venue -->
+          <div class="map-card reveal-text">
+            <a
+              class="map-illustration"
+              href="https://www.google.com/maps/search/?api=1&query=Vistara+CourtYard+Harahua+Varanasi"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Vistara CourtYard on Google Maps"
+            >
+              <svg class="map-svg" viewBox="0 0 360 190" xmlns="http://www.w3.org/2000/svg">
+                <!-- Soft illustrated roads -->
+                <rect width="360" height="190" fill="#f7eae5" />
+                <path d="M0 155 Q120 135 200 105 T360 55" stroke="#e4c9bd" stroke-width="16" fill="none" stroke-linecap="round" />
+                <path d="M35 25 Q95 95 140 190" stroke="#ebd5cb" stroke-width="11" fill="none" stroke-linecap="round" />
+                <path d="M235 0 Q255 95 290 190" stroke="#ebd5cb" stroke-width="10" fill="none" stroke-linecap="round" />
+
+                <!-- Animated Golden Route -->
+                <path class="route-dash pauseable" d="M58 148 Q155 130 242 74" stroke="#6e1f2f" stroke-width="3.5" fill="none" stroke-linecap="round" />
+
+                <!-- Airport landmark -->
+                <circle cx="58" cy="148" r="6" fill="#d4af37" stroke="#6e1f2f" stroke-width="2" />
+                <text x="26" y="172" font-family="Montserrat, sans-serif" font-size="10" font-weight="600" fill="#6e1f2f">Babatpur Airport Rd</text>
+
+                <!-- Harahua label -->
+                <text x="155" y="138" font-family="Montserrat, sans-serif" font-size="10" font-weight="600" fill="#8b5a63">Harahua</text>
+
+                <!-- Pulsing Venue Pin -->
+                <circle class="pin-pulse pauseable" cx="242" cy="74" r="14" fill="rgba(212, 175, 55, 0.35)" />
+                <path d="M242 42 C229 42 220 51 220 63 C220 77 242 94 242 94 C242 94 264 77 264 63 C264 51 255 42 242 42 Z" fill="#6e1f2f" stroke="#e8cf88" stroke-width="2" />
+                <circle cx="242" cy="62" r="6.5" fill="#e8cf88" />
+                <text x="190" y="32" font-family="Playfair Display, Georgia, serif" font-size="12" font-weight="700" fill="#6e1f2f">Vistara CourtYard</text>
+              </svg>
+              <span class="map-tap-badge" data-i18n="tapMap">Tap map to open ↗</span>
+            </a>
+
+            <div class="map-body">
+              <div class="venue-role-pill" data-i18n="locWeddingVenue">Wedding Venue • Baraat &amp; Pheras</div>
+              <h3 style="font-family: var(--font-display); font-size: 22px; color: var(--wine); margin: 0 0 6px;">
+                Vistara CourtYard
+              </h3>
+              <p style="font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0;">
+                Harahua Babatpur Airport Road, Varanasi
+              </p>
+              <div class="map-actions">
+                <a
+                  class="btn-wine"
+                  style="padding: 11px 12px; font-size: 12.5px;"
+                  href="https://www.google.com/maps/search/?api=1&query=Vistara+CourtYard+Harahua+Varanasi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="getDir"
+                >
+                  Get directions
+                </a>
+                <button class="btn-outline-wine" id="copyAddrBtn" type="button" data-copy-addr="Vistara CourtYard, Harahua Babatpur Airport Road, Varanasi" data-i18n="copyAddr">
+                  Copy address
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -349,6 +415,6 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="js/app.js?v=202612031750"></script>
+  <script src="js/app.js?v=202612091112"></script>
 </body>
 </html>

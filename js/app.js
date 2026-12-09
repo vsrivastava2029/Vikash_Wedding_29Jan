@@ -26,6 +26,10 @@
       storyHeading: "Our Story",
       locEyebrow: "Venue & Route",
       locHeading: "Location",
+      locWeddingVenue: "Wedding Venue • Baraat & Pheras",
+      locFestiveVenue: "Wedding Festive Venue • Home",
+      homeTitle: "Home — Senpura, Piplani Katra",
+      homeEventsNote: "Haldi, Sangeet & Matari Pujan",
       tapMap: "Tap map to open ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -59,6 +63,10 @@
       storyHeading: "हमारी कहानी",
       locEyebrow: "विवाह स्थल व मार्ग",
       locHeading: "स्थान",
+      locWeddingVenue: "विवाह स्थल • बारात व शुभ फेरे",
+      locFestiveVenue: "मांगलिक उत्सव स्थल • निवास",
+      homeTitle: "निवास — सेनपुरा, पिपलानी कटरा",
+      homeEventsNote: "हल्दी, संगीत व मटरी पूजन",
       tapMap: "मैप खोलें ↗",
       getDir: "दिशा-निर्देश",
       copyAddr: "पता कॉपी करें",
@@ -92,6 +100,10 @@
       storyHeading: "Hamari Kahani",
       locEyebrow: "Venue Aur Raasta",
       locHeading: "Location",
+      locWeddingVenue: "Wedding Venue • Baraat & Pheras",
+      locFestiveVenue: "Wedding Festive Venue • Ghar",
+      homeTitle: "Home — Senpura, Piplani Katra",
+      homeEventsNote: "Haldi, Sangeet & Matari Pujan",
       tapMap: "Map kholein ↗",
       getDir: "Get directions",
       copyAddr: "Copy address",
@@ -121,10 +133,10 @@
       name: { en: "Haldi", hi: "हल्दी समारोह", hinglish: "Haldi" },
       day: { en: "Wednesday, 27 Jan 2027", hi: "बुधवार, 27 जनवरी 2027", hinglish: "Wednesday, 27 Jan 2027" },
       time: { en: "Morning Celebrations", hi: "प्रातःकालीन उत्सव", hinglish: "Morning Celebrations" },
-      place: "C-7/93 Piplani Katra,Senpura,Varanasi",
-      dress: { en: "Wear Yellow", hi: "पीले परिधान", hinglish: "Wear Yellow" },
-      swatch: "#FACC15",
-      colorName: { en: "Yellow", hi: "पीला", hinglish: "Yellow" }
+      place: "C-7/93 Senpura Piplani Katra, Varanasi",
+      dress: { en: "Wear Pink & Yellow", hi: "गुलाबी व पीले परिधान", hinglish: "Wear Pink & Yellow" },
+      swatch: "linear-gradient(135deg, #ec4899, #facc15)",
+      colorName: { en: "Pink & Yellow", hi: "गुलाबी व पीला", hinglish: "Pink & Yellow" }
     },
     {
       id: "sangeet",
@@ -132,10 +144,7 @@
       name: { en: "Sangeet", hi: "संगीत संध्या", hinglish: "Sangeet" },
       day: { en: "Wednesday, 27 Jan 2027", hi: "बुधवार, 27 जनवरी 2027", hinglish: "Wednesday, 27 Jan 2027" },
       time: { en: "Evening Celebrations", hi: "संध्या उत्सव", hinglish: "Evening Celebrations" },
-      place: "C-7/93 Piplani Katra,Senpura,Varanasi",
-      dress: { en: "Indo-Western", hi: "इंडो-वेस्टर्न", hinglish: "Indo-Western" },
-      swatch: "linear-gradient(135deg, #2b3a67, #d4af37)",
-      colorName: { en: "Jewel & Gold", hi: "उत्सव रंग", hinglish: "Jewel & Gold" }
+      place: "C-7/93 Senpura Piplani Katra, Varanasi"
     },
     {
       id: "matari",
@@ -143,10 +152,7 @@
       name: { en: "Matari Pujan", hi: "मटरी पूजन", hinglish: "Matari Pujan" },
       day: { en: "Thursday, 28 Jan 2027", hi: "गुरुवार, 28 जनवरी 2027", hinglish: "Thursday, 28 Jan 2027" },
       time: { en: "Traditional Rituals", hi: "पारंपरिक पूजा", hinglish: "Traditional Rituals" },
-      place: "C-7/93 Piplani Katra,Senpura,Varanasi",
-      dress: { en: "Traditional", hi: "पारंपरिक", hinglish: "Traditional" },
-      swatch: "#E2CFAF",
-      colorName: { en: "Beige", hi: "बेज", hinglish: "Beige" }
+      place: "C-7/93 Senpura Piplani Katra, Varanasi"
     },
     {
       id: "pheras",
@@ -154,10 +160,7 @@
       name: { en: "Baraat & Pheras", hi: "बारात व शुभ फेरे", hinglish: "Baraat & Pheras" },
       day: { en: "Friday, 29 Jan 2027", hi: "शुक्रवार, 29 जनवरी 2027", hinglish: "Friday, 29 Jan 2027" },
       time: { en: "Pheras at 2:00 AM", hi: "फेरे रात्रि 2:00 बजे", hinglish: "Pheras at 2:00 AM" },
-      place: "Vistara CourtYard, Varanasi",
-      dress: { en: "Festive", hi: "उत्सवी परिधान", hinglish: "Festive" },
-      swatch: "linear-gradient(135deg, #9e1b24, #d4af37)",
-      colorName: { en: "Red & Gold", hi: "लाल व सुनहरा", hinglish: "Red & Gold" }
+      place: "Vistara CourtYard, Varanasi"
     }
   ];
 
@@ -708,6 +711,13 @@
     FESTIVITIES.forEach((fn, idx) => {
       const card = document.createElement("div");
       card.className = "fn-card-3d" + (fn.id === "haldi" ? " is-haldi" : "");
+      const dressMarkup = fn.dress
+        ? `
+          <div class="dress-row-3d">
+            <span>👗 ${fn.dress[currentLang]}</span>
+            <span>${fn.colorName[currentLang]}<span class="swatch-dot" style="background:${fn.swatch};"></span></span>
+          </div>`
+        : `<div class="fn-ornament-bar" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div>`;
       card.innerHTML = `
         <img class="fn-scene-bg" src="${sceneSprites[fn.id]}" alt="" />
         <div class="neighbor-veil"></div>
@@ -719,10 +729,7 @@
             <p class="fn-detail-line">⏰ ${fn.time[currentLang]}</p>
             <p class="fn-detail-line">📍 ${fn.place}</p>
           </div>
-          <div class="dress-row-3d">
-            <span>👗 ${fn.dress[currentLang]}</span>
-            <span>${fn.colorName[currentLang]}<span class="swatch-dot" style="background:${fn.swatch};"></span></span>
-          </div>
+          ${dressMarkup}
         </div>
       `;
       card.addEventListener("click", () => {
@@ -934,14 +941,16 @@
   document.getElementById("floatingHashtag").addEventListener("click", copyWeddingHashtag);
   document.getElementById("closingHashtagBtn").addEventListener("click", copyWeddingHashtag);
 
-  document.getElementById("copyAddrBtn").addEventListener("click", async () => {
-    const addr = "Vistara CourtYard, Harahua Babatpur Airport Road, Varanasi";
-    try {
-      await navigator.clipboard.writeText(addr);
-      showToast("Address copied!");
-    } catch {
-      showToast(addr);
-    }
+  document.querySelectorAll("[data-copy-addr]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const addr = btn.dataset.copyAddr;
+      try {
+        await navigator.clipboard.writeText(addr);
+        showToast("Address copied!");
+      } catch {
+        showToast(addr);
+      }
+    });
   });
 
   function applyLanguage(lang) {
